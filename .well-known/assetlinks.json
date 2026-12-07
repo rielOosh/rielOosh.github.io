@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rielsapps.shopper",
+      "sha256_cert_fingerprints": [
+        "85:99:D8:3D:95:17:04:46:AC:C4:EF:3B:92:31:1F:27:9F:DE:B2:08:E6:B8:0D:5B:CD:76:1C:34:D4:A9:A7:8B"
+      ]
+    }
+  }
+]
